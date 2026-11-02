@@ -1,0 +1,30 @@
+Nov 02 06:58:12 ep4-node flock[5073]: /opt/data/epmarket/epmarket.sh: 30: source: not found
+Nov 02 06:58:12 ep4-node flock[5073]: /opt/data/epmarket/epmarket.sh: 31: source: not found
+Nov 02 06:58:12 ep4-node flock[5073]: /opt/data/epmarket/epmarket.sh: 32: source: not found
+Nov 02 06:58:12 ep4-node flock[5073]: /opt/data/epmarket/epmarket.sh: 76: [[: not found
+Nov 02 06:58:12 ep4-node flock[5073]: /opt/data/epmarket/epmarket.sh: 121: update_market: not found
+Nov 02 06:58:12 ep4-node systemd[1]: epmarket.service: Main process exited, code=exited, status=127/n/a
+Nov 02 06:58:12 ep4-node systemd[1]: epmarket.service: Failed with result 'exit-code'.
+Nov 02 06:58:12 ep4-node systemd[1]: Failed to start epmarket.service - EPMarket Crypto Market Updater.
+Nov 02 06:58:43 ep4-node systemd[1]: Starting epmarket.service - EPMarket Crypto Market Updater...
+Nov 02 06:58:43 ep4-node flock[5076]: /opt/data/epmarket/epmarket.sh: 28: source: not found
+Nov 02 06:58:43 ep4-node flock[5076]: /opt/data/epmarket/epmarket.sh: 29: source: not found
+Nov 02 06:58:43 ep4-node flock[5076]: /opt/data/epmarket/epmarket.sh: 30: source: not found
+Nov 02 06:58:43 ep4-node flock[5076]: /opt/data/epmarket/epmarket.sh: 31: source: not found
+Nov 02 06:58:43 ep4-node flock[5076]: /opt/data/epmarket/epmarket.sh: 32: source: not found
+Nov 02 06:58:43 ep4-node flock[5076]: /opt/data/epmarket/epmarket.sh: 76: [[: not found
+Nov 02 06:58:43 ep4-node flock[5076]: /opt/data/epmarket/epmarket.sh: 121: update_market: not found
+Nov 02 06:58:43 ep4-node systemd[1]: epmarket.service: Main process exited, code=exited, status=127/n/a
+Nov 02 06:58:43 ep4-node systemd[1]: epmarket.service: Failed with result 'exit-code'.
+Nov 02 06:58:43 ep4-node systemd[1]: Failed to start epmarket.service - EPMarket Crypto Market Updater.
+Nov 02 06:59:14 ep4-node systemd[1]: Starting epmarket.service - EPMarket Crypto Market Updater...
+Nov 02 06:59:14 ep4-node flock[5082]: /opt/data/epmarket/epmarket.sh: 28: source: not found
+Nov 02 06:59:14 ep4-node flock[5082]: /opt/data/epmarket/epmarket.sh: 29: source: not found
+Nov 02 06:59:14 ep4-node flock[5082]: /opt/data/epmarket/epmarket.sh: 30: source: not found
+Nov 02 06:59:14 ep4-node flock[5082]: /opt/data/epmarket/epmarket.sh: 31: source: not found
+Nov 02 06:59:14 ep4-node flock[5082]: /opt/data/epmarket/epmarket.sh: 32: source: not found
+Nov 02 06:59:14 ep4-node flock[5082]: /opt/data/epmarket/epmarket.sh: 76: [[: not found
+Nov 02 06:59:14 ep4-node flock[5082]: /opt/data/epmarket/epmarket.sh: 121: update_market: not found
+Nov 02 06:59:14 ep4-node systemd[1]: epmarket.service: Main process exited, code=exited, status=127/n/a
+Nov 02 06:59:14 ep4-node systemd[1]: epmarket.service: Failed with result 'exit-code'.
+Nov 02 06:59:14 ep4-node systemd[1]: Failed to start epmarket.service - EPMarket Crypto Market Updater.
