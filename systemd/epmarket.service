@@ -1,0 +1,9 @@
+[Unit]
+Description=EPMarket Crypto Market Updater
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/flock -n /tmp/epmarket.lock /opt/data/epmarket/epmarket.sh -u
+
