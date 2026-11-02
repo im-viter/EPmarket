@@ -409,3 +409,14 @@
 [2026-11-02 10:27:38] Server error HTTP 500: /api/dollar
 [2026-11-02 10:28:12] Server error HTTP 500: /api/crypto/ETH
 [2026-11-02 10:28:38] Server error HTTP 500: /api/crypto/BTC
+[2026-11-02 10:30:11] Server error HTTP 500: /api/crypto/BTC
+[2026-11-02 10:30:18] Server error HTTP 500: /api/crypto/ETH
+[2026-11-02 10:30:18] Rate limit: /api/crypto/BTC
+[2026-11-02 10:30:22] Rate limit: /api/dollar
+[2026-11-02 10:30:42] Server error HTTP 500: /api/crypto/BTC
+[2026-11-02 10:30:49] Server error HTTP 500: /api/crypto/ETH
+[2026-11-02 10:31:20] Server error HTTP 500: /api/dollar
+[2026-11-02 10:32:51] Server error HTTP 500: /api/crypto/ETH
+[2026-11-02 10:32:53] Server error HTTP 500: /api/crypto/ETH
+[2026-11-02 10:33:10] Server error HTTP 500: /api/crypto/BTC
+[2026-11-02 10:36:21] Server error HTTP 500: /api/crypto/ETH
