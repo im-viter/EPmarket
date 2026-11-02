@@ -147,6 +147,8 @@ update_market() {
         echo "$symbol updated successfully."
 
     done < "$SYMBOLS_FILE"
+	
+    process_orders
 
     echo "Market update completed."
 }
